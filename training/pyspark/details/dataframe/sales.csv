@@ -1,0 +1,6 @@
+id,category,region,amount,day
+1,Books,North,20.0,2026-01-01
+2,Electronics,South,150.0,2026-01-02
+3,Books,North,30.0,2026-01-03
+4,Electronics,North,250.0,2026-01-04
+5,Books,South,40.0,2026-01-05

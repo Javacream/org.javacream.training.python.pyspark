@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Local PySpark",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "python": "/usr/local/bin/python",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Python: Databricks Connect",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "python": "/opt/venvs/databricks-connect/bin/python",
+      "console": "integratedTerminal"
+    }
+  ]
+}
