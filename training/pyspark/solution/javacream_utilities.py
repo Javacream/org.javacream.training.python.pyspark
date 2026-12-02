@@ -1,4 +1,8 @@
-def show_and_save_plot(pandas_df, plottype:str):
+from pyspark.sql import functions as F
+from pyspark.sql.types import NumericType
+import matplotlib.pyplot as plt
+
+def show_and_save_plot(pandas_df, plottype:str, numeric_columns, volume_path):
     SUPPORTED_PLOT_TYPES = ['Histogram', 'Boxplot']
     if not plottype in SUPPORTED_PLOT_TYPES:
         raise ValueError(f'Ungültiger Plottyp: {plottype}, must be in {SUPPORTED_PLOT_TYPES}')
